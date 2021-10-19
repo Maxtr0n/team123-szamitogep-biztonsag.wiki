@@ -1,6 +1,6 @@
-# Üdvözlünk a Team123 Számítógép biztonság házi feladat Wiki-jén!
+Üdvözlünk a Team123 Számítógép biztonság házi feladat Wiki-jén!
 
-## Csapatunk tagjai:
+## Csapatunk tagjai
 * Tóth Bence (tothbece)
 * Pércsi Máté (percsim)
 * Ipolyszegi Gábor Mihály (ipigabi98)
