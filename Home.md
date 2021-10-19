@@ -1,1 +1,1 @@
-Welcome to the team123-szamitogep-biztonsag wiki!
+Üdvözlünk a Team123 Számítógép biztonság Wiki-jén!
