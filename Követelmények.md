@@ -39,17 +39,19 @@ A funkcionális követelmények ismeretében nagy vonalakban fel tudjuk vázolni
 Az online áruház alkalmazás biztonsági követelményeit hat nagy kategóriába sorolhatjuk: CIA és AAA. Az egyes kategóriákhoz az alábbi követelményeket határozhatjuk meg:
 - Bizalmasság (confidentiality)
     - A felhasználók személyes adatait csak ők maguk és az adminisztrátorok ismerhetik meg. Az adminisztrátoroknak biztosítani kell a megismerhetőséget, hogy szükséges beavatkozás esetén azonosítani tudjanak felhasználókat.
-- Integritás (integrity)
+- Integritás (integrity)  
+    - A felhasználók csak saját adataikat módosíthatják.  
+    - A felhasználók csak a saját feltöltéseiket módosíthatják, törölhetik.  
+    - A felhasználók csak a saját megjegyzéseiket törölhetik.  
+    - Az adminisztrátorok bármelyik felhasználó feltöltéseit és adatait módosíthatják vagy törölhetik.
+
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/fig3.png" />
 </p>
 <p align="center">
   <b>3. ábra: Az online áruház és környezete</b>
 </p>
-    - A felhasználók csak saját adataikat módosíthatják.
-    - A felhasználók csak a saját feltöltéseiket módosíthatják, törölhetik.
-    - A felhasználók csak a saját megjegyzéseiket törölhetik.
-    - Az adminisztrátorok bármelyik felhasználó feltöltéseit és adatait módosíthatják vagy törölhetik.
+ 
 - Elérhetőség (availability)
     - A felhasználók bármikor hozzáférhetnek a rendszerhez.
     - A felhasználók bármely másik felhasználó (beleértve saját magát is) feltöltéséhez fűzhetnek megjegyzést.
@@ -81,7 +83,7 @@ A logikai assetek meghatározásához végig kell gondolni a use case-ek megval�
 
 Kétféle emberi assetet tudunk azonosítani, a felhasználókat és az adminisztrátorokat.
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/fig4.png" />
+  <img width="1000" src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/fig4.png" />
 </p>
 <p align="center">
   <b>4. ábra: A rendszer adatfolyam ábrája</b>
