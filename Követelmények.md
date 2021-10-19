@@ -1,5 +1,3 @@
-# KÖVETELMÉNYEK
-
 Az online áruház elkészítésének első lépéseként meg kell határoznunk egyes követelményeket, amelyeket a rendszerrel szemben szeretnénk támasztani. Ide tartoznak a funkcionális és a biztonsági követelmények is. Előbbit leírással és szemléltetésképpen UML use case diagramokkal szeretnénk bemutatni. A biztonsági követelmények ismertetéséhez és meghatározásához a Threat, Risk, Vulnerability Analysis módszert használjuk.
 
 ## FUNKCIONÁLIS KÖVETELMÉNYEK
