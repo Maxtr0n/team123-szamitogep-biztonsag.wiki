@@ -1,5 +1,6 @@
 A rendszer tesztelését két nagyobb csoportra oszthatjuk: a funkcionális tesztekre, amelyek segítségével a rendszer helyes működését és hibamentességét fogjuk tesztelni, illetve a biztonsági tesztekre, amelyek segítségével meggyőződhetünk arról, hogy a rendszer kielégíti a biztonsági követelményeket.
 # Funkcionális tesztelés
+Funkcionális teszteléshez elsősorban End-to-End (E2E) teszteket használunk, amelyek segítségével a teljes rendszer működésének helyességét tesztelni tudjuk.
 # Biztonsági tesztelés
 ## Coding standard
 A backend-et C# nyelven .NET platformon készítjük el, így ott a Microsoft által ajánlott _Secure coding guidelines_-t fogjuk követni.
