@@ -1,5 +1,7 @@
 A rendszer architektúráját komponens diagramon, a CAFF fájlok feltöltését/ letöltéstét komponensek között együttműködést szekvencia diagramon keresztül mutatjuk be.
 
+
+
 ## 3.1 A rendszer struktúrája
 
 A rendszer több komponensből áll, amiket a 5. ábra jelenít meg. A felhasználók illetve adminisztrátorok számára az alábbi interfészek elérhetőek:
