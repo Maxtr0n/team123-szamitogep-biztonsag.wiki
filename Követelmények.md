@@ -18,10 +18,8 @@ A rendszernek többféle felhasználóját különböztetjük meg: az átlagos u
     - adatokat módosítani
     - adatokat törölni a rendszerből
 
- 
 1. ÁBRA: ADMINISZTRÁTOROKHOZ KÖTHETŐ USE CASE-EK
-
  
 2. ÁBRA: FELHASZNÁLÓKHOZ KÖTHETŐ USE CASE-EK
 
-2.2. BIZTONSÁGI KÖVETELMÉNYEK ÉS CÉLOK
+## BIZTONSÁGI KÖVETELMÉNYEK ÉS CÉLOK
