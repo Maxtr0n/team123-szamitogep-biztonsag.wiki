@@ -1,0 +1,2 @@
+# Funkcionális tesztelés
+# Biztonsági tesztelés
