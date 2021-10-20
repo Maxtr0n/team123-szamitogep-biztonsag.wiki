@@ -1,6 +1,6 @@
 A rendszer architektúráját komponens diagramon, a CAFF fájlok feltöltését/ letöltéstét komponensek között együttműködést szekvencia diagramon keresztül mutatjuk be.
 
-
+![Fájlkezelő rendszer komponens diagramja](https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/architecture/K%C3%A9p1.png)
 
 ## 3.1 A rendszer struktúrája
 
