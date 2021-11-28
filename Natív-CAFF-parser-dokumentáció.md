@@ -1,0 +1,43 @@
+
+# CAFF parser
+## Fordítás
+A forráskód fordításához mi a [CLion](https://www.jetbrains.com/clion/) programot, és az abban található [CMake](https://cmake.org/) eszközt használtuk.
+## Használat
+A lefordított parser program használatához 4 argumentum megadása szükséges:
+
+|#|Argumentum |Leírás|
+|--|--|--|
+|1.|`--if`|Kapcsoló, amely azt jelzi, hogy a következő argumentum az `[input file path]`.  |
+|2.|`[input file path]`|Útvonal a feldolgozandó `.caff` fájlhoz.|
+|3.|`--of`|Kapcsoló, amely azt jelzi, hogy a következő argumentum az `[output file name]`.  |
+|4.|`[output file name]`|Útvonal és fájlnév a kimeneti fájlokhoz, kiterjesztés **nélkül**.|
+
+
+Az 1. és 3. argumentum sorrendje felcserélhető (ekkor nyilvánvalóan a 2-4. is cserélődik).
+A program futtatása után a megadott kimeneti célhelyre két fájl generálódik: egy `.gif` az eredeti fájl animációjával, illetve egy `.json`, amely a `.caff`-ban tárolt metaadatokat tartalmazza további feldolgozás céljából.
+
+## Felhasznált külső könyvtárak
+A parser megírásához a következő külső forráskódokat használtuk fel:
+- a GIF készítéshez [Charlie Tangora `gif.h` könyvtárát](https://github.com/charlietangora/gif-h/blob/master/gif.h)
+- a JSON sorosításhoz [Niels Lohmann `json.hpp` könyvtárát](https://github.com/nlohmann/json/blob/develop/single_include/nlohmann/json.hpp)
+
+## Memory-leak ellenőrzés
+Az ellenőrzéshez a [_valgrind_](https://www.valgrind.org/) eszközt használtuk. A program nem talált memóriaszivárgást a programban:
+```
+tothb@tb:~/parser$ valgrind --leak-check=yes ./a.out --if examples/1.caff --of out/valgrind
+==1658== Memcheck, a memory error detector
+==1658== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==1658== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==1658== Command: ./a.out --if examples/1.caff --of out/valgrind
+==1658== 
+Parsing ended successfully.
+==1658== 
+==1658== HEAP SUMMARY:
+==1658==     in use at exit: 0 bytes in 0 blocks
+==1658==   total heap usage: 158 allocs, 158 frees, 37,463,753 bytes allocated
+==1658== 
+==1658== All heap blocks were freed -- no leaks are possible
+==1658== 
+==1658== For counts of detected and suppressed errors, rerun with: -v
+==1658== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+```
