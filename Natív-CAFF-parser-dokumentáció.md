@@ -1,5 +1,5 @@
-
 # CAFF parser
+Az alábbiakban a házi feladathoz elkészített CAFF parser dokumentációja olvasható. A parsert `C++` nyelven készítettük el.
 ## Fordítás
 A forráskód fordításához mi a [CLion](https://www.jetbrains.com/clion/) programot, és az abban található [CMake](https://cmake.org/) eszközt használtuk.
 ## Használat
@@ -21,6 +21,9 @@ A parser megírásához a következő külső forráskódokat használtuk fel:
 - a GIF készítéshez [Charlie Tangora `gif.h` könyvtárát](https://github.com/charlietangora/gif-h/blob/master/gif.h)
 - a JSON sorosításhoz [Niels Lohmann `json.hpp` könyvtárát](https://github.com/nlohmann/json/blob/develop/single_include/nlohmann/json.hpp)
 
+## A program felépítése
+TODO.
+
 ## Memory-leak ellenőrzés
 Az ellenőrzéshez a [_valgrind_](https://www.valgrind.org/) eszközt használtuk. A program nem talált memóriaszivárgást a programban:
 ```
@@ -41,3 +44,8 @@ Parsing ended successfully.
 ==1658== For counts of detected and suppressed errors, rerun with: -v
 ==1658== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
 ```
+
+## Dinamikus ellenőrzés - AFL
+A komponens a CAFF bemeneten rossz formátumú fájlt is kaphat, ezért tesztelni szükséges esetlegesen rosszindulatú CAFF fájlok ellen. Ehhez az [_American Fuzzy Lop_](https://github.com/google/AFL) nevű fuzzing eszközt használtuk.
+
+TODO.
