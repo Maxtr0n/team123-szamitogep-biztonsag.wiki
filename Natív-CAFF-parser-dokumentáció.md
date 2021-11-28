@@ -48,4 +48,12 @@ Parsing ended successfully.
 ## Dinamikus ellenőrzés - AFL
 A komponens a CAFF bemeneten rossz formátumú fájlt is kaphat, ezért tesztelni szükséges esetlegesen rosszindulatú CAFF fájlok ellen. Ehhez az [_American Fuzzy Lop_](https://github.com/google/AFL) nevű fuzzing eszközt használtuk.
 
-TODO.
+### 1. futtatás
+Az első indítás viszonylag gyorsan (nagyjából 3-4 perc) generált kb. 90 hibás bemenetet. Hamar kiderült, hogy két pontenciális hibás esetet nem kezeltünk le:
+1. A külső JSON komponens által dobott hibákat,
+2. valamint azt az esetet, ha a `creator` várt hosszúsága túl nagy és emiatt nem sikerül megfelelő méretű memóriát foglalni.
+
+A hibák javítása után következett egy új, már sikeresebb AFL futtatás.
+
+### 2. futtatás
+... TODO
