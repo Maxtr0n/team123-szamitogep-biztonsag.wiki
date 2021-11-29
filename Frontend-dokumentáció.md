@@ -1,3 +1,3 @@
-### Struktúra
-### User pages
-### Admin pages
+## Struktúra
+## User pages
+## Admin pages
