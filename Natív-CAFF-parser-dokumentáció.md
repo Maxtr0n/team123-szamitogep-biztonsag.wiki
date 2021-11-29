@@ -50,7 +50,7 @@ A komponens a CAFF bemeneten rossz formátumú fájlt is kaphat, ezért teszteln
 
 ### 1. futtatás
 Az első indítás viszonylag gyorsan (nagyjából 3-4 perc) generált kb. 90 hibás bemenetet. Hamar kiderült, hogy két pontenciális hibás esetet nem kezeltünk le:
-1. A külső JSON komponens által dobott hibákat,
+1. a külső JSON komponens által dobott hibákat,
 2. valamint azt az esetet, ha a `creator` várt hosszúsága túl nagy és emiatt nem sikerül megfelelő méretű memóriát foglalni.
 
 A hibák [javítása után](https://github.com/Maxtr0n/team123-szamitogep-biztonsag/commit/9ac9a9bbf0319467ed06a580879a184f0f6c9a49) következett egy új, már sikeresebb AFL futtatás.
@@ -58,4 +58,4 @@ A hibák [javítása után](https://github.com/Maxtr0n/team123-szamitogep-bizton
 ### 2. futtatás
 A második futás 6 óra elteltével talált [egy hibás bemenetet](https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/parser/examples/run2_fail.caff), a gif generálásánál volt egy nem kezelt hiba, melyet [javítottunk](https://github.com/Maxtr0n/team123-szamitogep-biztonsag/commit/37f3496900699d30bd7ea96c4277ef140fcc4e70).
 
-KÉP HELYE
+![AFL run2](https://raw.githubusercontent.com/Maxtr0n/team123-szamitogep-biztonsag/main/images/afl_run2_final.png)
