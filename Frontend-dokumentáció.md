@@ -11,7 +11,7 @@ Minden, a felületen megtalálható oldalhoz külön Angular komponens használt
 Az úgynevezett guard-ok angular service-ként viselkednek. Feladatuk, hogy a felhasználót megakadályozzák abban, hogy az alkalmazás bizonyos felületeit elérhessék. Esetünkben például **ne férhessen hozzá a Standard User az Admin felületekhez**, hogyha esetleg tudomást szerez az oldalhoz tartozó url-ről. De hasonlóan járunk el minden esetben, ha nem történt előzetes autentikáció, illetve nem a megfelelő szerepű user használná az oldalt. Eltérő guard-ot használunk mind az admin, mind a standard user felületekhez.
 
 ### Autentikáció
-A felhasználók, legyen szó standard userről vagy adminról, a **Sign In** pagen jelentkezhetnek be. Fontos megjegyezni, hogy az előbbi csak a "User", utóbbi csak az "Admin" tabhoz tartozó formon keresztül léphet be.
+A felhasználók, legyen szó standard userről vagy adminról, a **Sign In** pagen jelentkezhetnek be. Fontos megjegyezni, hogy az előbbi csak a "User", utóbbi csak az "Admin" tabhoz tartozó formon keresztül léphet be. Belépést követően kapunk a szervertől egy JWT tokent, ami a felhasználót azonosítja, és segítségével érhetőek el a további kérések. Ezt a token a **sessionStorage-ben** tároljuk el, emelett nyílvántartjuk még a felhasználó id-ját és a szerepét (standard/admin) is. A **sessionStorage-ról** azt érdemes tudni, hogy tartalma 30 perc vagy böngésző bezárás után törlődik. A felhasználóhoz kapcsolódóan semmilyen szenzitív adatot nem tárolunk el, gondolunk itt a névre, az emailre, vagy a jelszóra. A **Sign In** page az alábbi ábrákon látható:
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/common/user_login.PNG" width="100%"/>
