@@ -4,7 +4,8 @@ Az alkalamzás kliens részét Angular keretrendszer segítségével készített
 ### Felépítés
 Minden, a felületen megtalálható oldalhoz külön Angular komponens használtunk, továbbá elkülönítettük egymástól az Admin illetve a Standard User-hez tartozó felületeket is. Az áttekinthetőség érdekében az egyes, funkcionalitásban eltérő egységeket külön mappában vettük fel, a mappa nevében utalva, hogy milyen feladatot látnak el. A felépítést az alábbi ábra szemlélteti:
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/common/file_system.PNG" width="20%"/>
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/common/file_system.PNG" width="20%"/><br>
+  <b>1. ábra: Fájl rendszer.</b>
 </p>  
 
 ### Regisztráció
@@ -22,10 +23,12 @@ A felhasználók, legyen szó standard userről vagy adminról, a **Sign In** pa
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/common/user_login.PNG" width="100%"/>
+  <b>2. ábra: User login.</b>
 </p>
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/common/admin_login.PNG" width="100%"/>
+  <b>3. ábra: Admin login.</b>
 </p>
 
 ### Guards
@@ -36,4 +39,16 @@ A szerver felé történő kérések esetén a legtöbb esetben szükség van ar
 A kérésekre kapott választ is ellenőrizhetjük. Esetükben 401 (Unauthorized) státuszkódú válasz esetén automatikusan visszairányítjuk a user-t a bejelentkező oldalra, és a sessionStorage tartalmát is töröljük.
 
 ## User pages
+A Standard felhasználó számára két oldalt jelenítünk meg: a **Caff Images** és a **Profile** page-et. Az elsőnél az összes felhasználó összes feldolgozás utáni CAFF fájlját tekinthetjük meg, a másodiknál csak a saját fáljainkat. Egy caff fájlhoz hozzátartozik a létrehozó felhasználó neve (4.ábrán: **Bianka Cassin**), a caff-hoz tartozó rövidebb leírás (**"Quia quos soluta a."**), a feldolgozás utáni gif, a kártya alsó felén pedig bal oldaon egy **Comments** gomb, ami a kommenteket tartalmazó dialógusablakot hozza fel, jobb oldalon pedig a letöltés gomb.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/caff_images.PNG" width="100%"/>
+  <b>4. ábra: Caff Images page.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/comments_dialog.PNG" width="100%"/>
+  <b>5. ábra: Comments dialógus.</b>
+</p>
+
 ## Admin pages
