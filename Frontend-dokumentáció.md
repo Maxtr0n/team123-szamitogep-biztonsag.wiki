@@ -1,6 +1,8 @@
 ## Struktúra  
 ### Technológia
-Az alkalamzás kliens részét Angular keretrendszer segítségével készítettük el. A design elemekhez ezenfelül Angular Material-t használtunk.
+
+Az alkalamzás kliens részét Angular keretrendszer segítségével készítettük el. A design elemekhez ezenfelül Angular Material-t használtunk. Magát a webalkalmazást c# nyelven, Visual Studio segítségével hoztuk létre, azon belül az **ASP.NET Core with Angular** beépített template-et használtuk, így maga a klienshez tartozó forrás is a backend solution mellé került be. A teljes kliens megtalálható az [Angular kliens](https://github.com/Maxtr0n/team123-szamitogep-biztonsag/tree/main/CAFFAdapterClient/CAFFAdapterClient/ClientApp) mappán belül.
+
 ### Felépítés
 Minden, a felületen megtalálható oldalhoz külön Angular komponens használtunk, továbbá elkülönítettük egymástól az Admin illetve a Standard User-hez tartozó felületeket is. Az áttekinthetőség érdekében az egyes, funkcionalitásban eltérő egységeket külön mappában vettük fel, a mappa nevében utalva, hogy milyen feladatot látnak el. A felépítést az alábbi ábra szemlélteti:
 <p align="center">
@@ -49,12 +51,12 @@ A Standard felhasználó számára két oldalt jelenítünk meg: a **Caff Images
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/comments_dialog.PNG" width="100%"/>
-  <b>5. ábra: Comments dialógus.</b>
+  <b>5. ábra: Kommentek dialógus.</b>
 </p>
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/delete_comment.PNG" width="100%"/>
-  <b>6. ábra: Comments dialógus.</b>
+  <b>6. ábra: Komment törlése.</b>
 </p>
 
 ### Profile page
