@@ -58,7 +58,8 @@ A Standard felhasználó számára két oldalt jelenítünk meg: a **Caff Images
 </p>
 
 ### Profile page
-A profil részleteit tartalmazó oldalon felül található egy kis rész, ami a felhasználó regisztrációkor megadott adatait tünteti fel. Ezen kártya jobb oldalán az **Edit** illetve a **Change password** gombok, első segítségével módosítható a vezeték -és/vagy a keresztnév, másodikkal a jelszó. Ezek alatt az **Upload CAFF file** gomb, ami egy dialógust dob fel. Láthatunk példát sikeres (7.ábra) és sikertelen (8.ábra) fájl előnézetre is.
+A profil részleteit tartalmazó oldalon felül található egy kis rész, ami a felhasználó regisztrációkor megadott adatait tünteti fel. Ezen kártya jobb oldalán az **Edit** illetve a **Change password** gombok, első segítségével módosítható a vezeték -és/vagy a keresztnév (8.ábra), másodikkal a jelszó (9.ábra). Ezek alatt az **Upload CAFF file** gomb, ami egy dialógust dob fel. Láthatunk példát sikeres (10.ábra) és sikertelen (11.ábra) fájl előnézetre is.  
+Alatta találhatóak a saját caff fájljaink egy apróbb felbontásban, ezen szerkeszthetjük a leírást (12.ábra), valamint törölhetjük is azt (13.ábra).
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/user_profile.PNG" width="100%"/>
@@ -66,13 +67,33 @@ A profil részleteit tartalmazó oldalon felül található egy kis rész, ami a
 </p>
 
 <p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/edit_profile_dialog.PNG" width="100%"/>
+  <b>8. ábra: Adatok módosítása.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/ch_pw_dialog.PNG" width="100%"/>
+  <b>9. ábra: Jelszó módosítása.</b>
+</p>
+
+<p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/valid_caff_preview.PNG" width="100%"/>
-  <b>8. ábra: Sikeres előnézet.</b>
+  <b>10. ábra: Sikeres előnézet.</b>
 </p>
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/bad_caff_error.PNG" width="100%"/>
-  <b>9. ábra: Sikertelen előnézet.</b>
+  <b>11. ábra: Sikertelen előnézet.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/edit_description.PNG" width="100%"/>
+  <b>12. ábra: Caff leírás szerkesztése.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/delete_gif.PNG" width="100%"/>
+  <b>13. ábra: Caff törlése.</b>
 </p>
 
 ## Admin pages
