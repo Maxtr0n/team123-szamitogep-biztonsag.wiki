@@ -39,7 +39,8 @@ A szerver felé történő kérések esetén a legtöbb esetben szükség van ar
 A kérésekre kapott választ is ellenőrizhetjük. Esetükben 401 (Unauthorized) státuszkódú válasz esetén automatikusan visszairányítjuk a user-t a bejelentkező oldalra, és a sessionStorage tartalmát is töröljük.
 
 ## User pages
-A Standard felhasználó számára két oldalt jelenítünk meg: a **Caff Images** és a **Profile** page-et. Az elsőnél az összes felhasználó összes feldolgozás utáni CAFF fájlját tekinthetjük meg, a másodiknál csak a saját fáljainkat. Egy caff fájlhoz hozzátartozik a létrehozó felhasználó neve (4.ábrán: **Bianka Cassin**), a caff-hoz tartozó rövidebb leírás (**"Quia quos soluta a."**), a feldolgozás utáni gif, a kártya alsó felén pedig bal oldaon egy **Comments** gomb, ami a kommenteket tartalmazó dialógusablakot hozza fel, jobb oldalon pedig a letöltés gomb.
+### CAff Images page
+A Standard felhasználó számára két oldalt jelenítünk meg: a **Caff Images** és a **Profile** page-et. Az elsőnél az összes felhasználó összes feldolgozás utáni CAFF fájlját tekinthetjük meg, a másodiknál csak a saját fáljainkat. Egy caff fájlhoz hozzátartozik a létrehozó felhasználó neve (4.ábrán: **Bianka Cassin**), a caff-hoz tartozó rövidebb leírás (**"Quia quos soluta a."**), a feldolgozás utáni gif, a kártya alsó felén pedig bal oldalon egy **Comments** gomb, ami a kommenteket tartalmazó dialógusablakot hozza fel (5.ábra), jobb oldalon pedig a letöltés gomb. A saját kommentünknél található egy kis szemetes ikon, amivel törölhetjük az adott kommentet megerősítést követően (6.ábra).
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/caff_images.PNG" width="100%"/>
@@ -49,6 +50,29 @@ A Standard felhasználó számára két oldalt jelenítünk meg: a **Caff Images
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/comments_dialog.PNG" width="100%"/>
   <b>5. ábra: Comments dialógus.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/delete_comment.PNG" width="100%"/>
+  <b>6. ábra: Comments dialógus.</b>
+</p>
+
+### Profile page
+A profil részleteit tartalmazó oldalon felül található egy kis rész, ami a felhasználó regisztrációkor megadott adatait tünteti fel. Ezen kártya jobb oldalán az **Edit** illetve a **Change password** gombok, első segítségével módosítható a vezeték -és/vagy a keresztnév, másodikkal a jelszó. Ezek alatt az **Upload CAFF file** gomb, ami egy dialógust dob fel. Láthatunk példát sikeres (7.ábra) és sikertelen (8.ábra) fájl előnézetre is.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/user_profile.PNG" width="100%"/>
+  <b>7. ábra: Profile page.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/valid_caff_preview.PNG" width="100%"/>
+  <b>8. ábra: Sikeres előnézet.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/user/bad_caff_error.PNG" width="100%"/>
+  <b>9. ábra: Sikertelen előnézet.</b>
 </p>
 
 ## Admin pages
