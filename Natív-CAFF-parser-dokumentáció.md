@@ -53,7 +53,9 @@ Az első indítás viszonylag gyorsan (nagyjából 3-4 perc) generált kb. 90 hi
 1. A külső JSON komponens által dobott hibákat,
 2. valamint azt az esetet, ha a `creator` várt hosszúsága túl nagy és emiatt nem sikerül megfelelő méretű memóriát foglalni.
 
-A hibák javítása után következett egy új, már sikeresebb AFL futtatás.
+A hibák [javítása után](https://github.com/Maxtr0n/team123-szamitogep-biztonsag/commit/9ac9a9bbf0319467ed06a580879a184f0f6c9a49) következett egy új, már sikeresebb AFL futtatás.
 
 ### 2. futtatás
-... TODO
+A második futás 6 óra elteltével talált [egy hibás bemenetet](https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/parser/examples/run2_fail.caff), a gif generálásánál volt egy nem kezelt hiba, melyet [javítottunk](https://github.com/Maxtr0n/team123-szamitogep-biztonsag/commit/37f3496900699d30bd7ea96c4277ef140fcc4e70).
+
+KÉP HELYE
