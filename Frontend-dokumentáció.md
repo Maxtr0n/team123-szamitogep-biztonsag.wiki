@@ -39,7 +39,7 @@ A szerver felé történő kérések esetén a legtöbb esetben szükség van ar
 A kérésekre kapott választ is ellenőrizhetjük. Esetükben 401 (Unauthorized) státuszkódú válasz esetén automatikusan visszairányítjuk a user-t a bejelentkező oldalra, és a sessionStorage tartalmát is töröljük.
 
 ## User pages
-### CAff Images page
+### Caff Images page
 A Standard felhasználó számára két oldalt jelenítünk meg: a **Caff Images** és a **Profile** page-et. Az elsőnél az összes felhasználó összes feldolgozás utáni CAFF fájlját tekinthetjük meg, a másodiknál csak a saját fáljainkat. Egy caff fájlhoz hozzátartozik a létrehozó felhasználó neve (4.ábrán: **Bianka Cassin**), a caff-hoz tartozó rövidebb leírás (**"Quia quos soluta a."**), a feldolgozás utáni gif, a kártya alsó felén pedig bal oldalon egy **Comments** gomb, ami a kommenteket tartalmazó dialógusablakot hozza fel (5.ábra), jobb oldalon pedig a letöltés gomb. A saját kommentünknél található egy kis szemetes ikon, amivel törölhetjük az adott kommentet megerősítést követően (6.ábra).
 
 <p align="center">
