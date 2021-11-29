@@ -1,7 +1,7 @@
 ## Struktúra  
 ### Technológia
 
-Az alkalamzás kliens részét Angular keretrendszer segítségével készítettük el. A design elemekhez ezenfelül Angular Material-t használtunk. Magát a webalkalmazást C# nyelven, Visual Studio segítségével hoztuk létre, azon belül az **ASP.NET Core with Angular** beépített template-et használtuk, így maga a klienshez tartozó forrás is a backend solution mellé került be. A teljes kliens megtalálható az [Angular kliens](https://github.com/Maxtr0n/team123-szamitogep-biztonsag/tree/main/CAFFAdapterClient/CAFFAdapterClient/ClientApp) mappában.
+Az alkalamzás kliens részét Angular keretrendszer segítségével készítettük el. A design elemekhez ezenfelül Angular Material-t használtunk. Magát a webalkalmazást C# nyelven, Visual Studio segítségével hoztuk létre, azon belül az **ASP.NET Core with Angular** beépített template-et használtuk, így maga a klienshez tartozó forrás is a backend solution mellé került be. A teljes kliens megtalálható az [Angular kliens](https://github.com/Maxtr0n/team123-szamitogep-biztonsag/tree/main/CAFFAdapterClient/CAFFAdapterClient/ClientApp) mappában, és az angularhoz tartozó **ng serve** command line paranccsal külön is indítható, számunkra ezt a Visual Studio a szerver indítása után automatikusan megoldja.
 
 ### Felépítés
 Minden, a felületen megtalálható oldalhoz külön Angular komponens használtunk, továbbá elkülönítettük egymástól az Admin illetve a Standard User-hez tartozó felületeket is. Az áttekinthetőség érdekében az egyes, funkcionalitásban eltérő egységeket külön mappában vettük fel, a mappa nevében utalva, hogy milyen feladatot látnak el. A felépítést az alábbi ábra szemlélteti:
