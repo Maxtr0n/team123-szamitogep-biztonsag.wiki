@@ -4,7 +4,22 @@ Az alkalamzás kliens részét Angular keretrendszer segítségével készített
 ### Felépítés
 Minden, a felületen megtalálható oldalhoz külön Angular komponens használtunk, továbbá elkülönítettük egymástól az Admin illetve a Standard User-hez tartozó felületeket is. Az áttekinthetőség érdekében az egyes, funkcionalitásban eltérő egységeket külön mappában vettük fel, a mappa nevében utalva, hogy milyen feladatot látnak el. A felépítést az alábbi ábra szemlélteti:
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/tree/angular_client/images/frontend/common/file_system.PNG" width="100%"/>
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/common/file_system.PNG" width="20%"/>
+</p>  
+
+### Guards
+Az úgynevezett guard-ok angular service-ként viselkednek. Feladatuk, hogy a felhasználót megakadályozzák abban, hogy az alkalmazás bizonyos felületeit elérhessék. Esetünkben például **ne férhessen hozzá a Standard User az Admin felületekhez**, hogyha esetleg tudomást szerez az oldalhoz tartozó url-ről. De hasonlóan járunk el minden esetben, ha nem történt előzetes autentikáció, illetve nem a megfelelő szerepű user használná az oldalt. Eltérő guard-ot használunk mind az admin, mind a standard user felületekhez.
+
+### Autentikáció
+A felhasználók, legyen szó standard userről vagy adminról, a **Sign In** pagen jelentkezhetnek be. Fontos megjegyezni, hogy az előbbi csak a "User", utóbbi csak az "Admin" tabhoz tartozó formon keresztül léphet be.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/common/user_login.PNG" width="100%"/>
 </p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/angular_client/images/frontend/common/admin_login.PNG" width="100%"/>
+</p>
+
 ## User pages
 ## Admin pages
