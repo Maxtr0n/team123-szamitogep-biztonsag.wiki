@@ -42,7 +42,7 @@ A kérésekre kapott választ is ellenőrizhetjük. Esetükben 401 (Unauthorized
 
 ## User pages
 ### Caff Images page
-A Standard felhasználó számára két oldalt jelenítünk meg: a **Caff Images** és a **Profile** page-et. Az elsőnél az összes felhasználó összes feldolgozás utáni CAFF fájlját tekinthetjük meg, a másodiknál csak a saját fáljainkat. Egy caff fájlhoz hozzátartozik a létrehozó felhasználó neve (4.ábrán: **Bianka Cassin**), a caff-hoz tartozó rövidebb leírás (**"Quia quos soluta a."**), a feldolgozás utáni gif, a kártya alsó felén pedig bal oldalon egy **Comments** gomb, ami a kommenteket tartalmazó dialógusablakot hozza fel (5.ábra), jobb oldalon pedig a letöltés gomb. A saját kommentünknél található egy kis szemetes ikon, amivel törölhetjük az adott kommentet megerősítést követően (6.ábra).
+A Standard felhasználó számára két oldalt jelenítünk meg: a **Caff Images** és a **Profile** page-et. Az elsőnél az összes felhasználó összes feldolgozás utáni CAFF fájlját tekinthetjük meg, a másodiknál csak a saját fáljainkat. Egy caff fájlhoz hozzátartozik a létrehozó felhasználó neve (4.ábrán: **Bianka Cassin**), a caff-hoz tartozó rövidebb leírás (**"Quia quos soluta a."**), az i gombra kattintva a **metadata** információk (), a feldolgozás utáni gif, a kártya alsó felén pedig bal oldalon egy **Comments** gomb, ami a kommenteket tartalmazó dialógusablakot hozza fel (5.ábra), jobb oldalon pedig a letöltés gomb. A saját kommentünknél található egy kis szemetes ikon, amivel törölhetjük az adott kommentet megerősítést követően (6.ábra).
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/caff_images.PNG" width="100%"/>
@@ -51,12 +51,17 @@ A Standard felhasználó számára két oldalt jelenítünk meg: a **Caff Images
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/comments_dialog.PNG" width="100%"/>
-  <b>5. ábra: Kommentek dialógus.</b>
+  <b>5. ábra: Metadata.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/comments_dialog.PNG" width="100%"/>
+  <b>6. ábra: Kommentek dialógus.</b>
 </p>
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/delete_comment.PNG" width="100%"/>
-  <b>6. ábra: Komment törlése.</b>
+  <b>7. ábra: Komment törlése.</b>
 </p>
 
 ### Profile page
@@ -65,37 +70,37 @@ Alatta találhatóak a saját caff fájljaink egy apróbb felbontásban, ezen sz
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/user_profile.PNG" width="100%"/>
-  <b>7. ábra: Profile page.</b>
+  <b>8. ábra: Profile page.</b>
 </p>
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/edit_profile_dialog.PNG" width="100%"/>
-  <b>8. ábra: Adatok módosítása.</b>
+  <b>9. ábra: Adatok módosítása.</b>
 </p>
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/ch_pw_dialog.PNG" width="100%"/>
-  <b>9. ábra: Jelszó módosítása.</b>
+  <b>10. ábra: Jelszó módosítása.</b>
 </p>
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/valid_caff_preview.PNG" width="100%"/>
-  <b>10. ábra: Sikeres előnézet.</b>
+  <b>11. ábra: Sikeres előnézet.</b>
 </p>
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/bad_caff_error.PNG" width="100%"/>
-  <b>11. ábra: Sikertelen előnézet.</b>
+  <b>12. ábra: Sikertelen előnézet.</b>
 </p>
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/edit_description.PNG" width="100%"/>
-  <b>12. ábra: Caff leírás szerkesztése.</b>
+  <b>13. ábra: Caff leírás szerkesztése.</b>
 </p>
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/delete_gif.PNG" width="100%"/>
-  <b>13. ábra: Caff törlése.</b>
+  <b>14. ábra: Caff törlése.</b>
 </p>
 
 ## Admin pages
