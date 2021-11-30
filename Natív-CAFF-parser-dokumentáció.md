@@ -22,7 +22,41 @@ A parser megírásához a következő külső forráskódokat használtuk fel:
 - a JSON sorosításhoz [Niels Lohmann `json.hpp` könyvtárát](https://github.com/nlohmann/json/blob/develop/single_include/nlohmann/json.hpp)
 
 ## A program felépítése
-TODO.
+A parser program a két külső könyvtáron kívül három fájlból áll: 
+
+### parserClasses.hpp
+Ebben a fájlban vannak definiálva a parsoláshoz szükséges osztályok és azok függvényei.
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/110807f04e4877b85d2cd65a5c8b1c33584116be/images/caff_diagram.png"/><br>
+  <b>parserClasses.hpp osztálydiagram</b>
+</p>
+
+A CAFF és CIFF fájlformátum dokumentációja alapján ezeknek C++ osztályokra leképzett modelljei a `Ciff` és `Caff` osztály.
+
+A beolvasás segítésére hivatott struktúra a `CaffBlock`, mely a CAFF fájl egy blokkjának adatait reprezentálja.
+
+A hibás CAFF fájlformátum jelzésére létrehoztunk egy `CaffFormatErrorException` kivételt, mely tárolja az adott formátumhibát szöveges formátumban.
+Ezt hiba esetén kiírja a program a standard kimenetre.
+
+###  parserClasses.cpp
+
+Ez a fájl tartalmazza a beolvasást végző függvények implementációját, valamint egy segédfüggvényt a formátum ellenőrzésére.
+
+Minden osztály beolvasó függvénye egy `ifstream` típusú referenciát vár, melyen keresztül beolvashatja az adott osztályhoz tartozó adatokat. A beolvasás a fájlformátumok dokumentációja alapján történik, adott méretnyi adatot olvasunk be az adott tagváltozóba, megfelelő típusra konvertálva. Ezután a beolvasott méretek alapján beolvasásra kerülnek az előre nem definiált hosszúságú elemek. Az objektum beolvasása után pedig összehasonlításra kerülnek a megadott méretek és a hozzájuk tartozó parsolt adatok mérete. Ha ezek eltérnek, akkor egy `CaffFormatErrorException` kivételt dob a program az adott eltérésre utaló szöveggel, melyet a main.cpp-ben kezelünk le.
+
+A ` bool magicCheck()` segédfüggvény pedig egy egyszerű `char[]` összehasonlító, hogy segítse a `magic` adatrészek ellenőrzését.
+
+###  main.cpp
+
+A teljes parsolás folyamatát ebben a fájlban valósítottuk meg, mely felhasználja a két említett külső könyvtárat és a `parserClasses`-t.
+
+Első lépésként ellenőrzi a megadott argumentumokat, majd azok alapján megnyitja a CAFF fájlt és nekilát az olvasásnak. A beolvasás `CaffBlock`-onként történik. Először beolvassuk az azonosítóját, majd a hosszát és az azonosító alapján meghívjuk a `Caff` objektum megfelelő adattagjának a `read` függvényét. Miután ez visszatér, ellenőrizzük, hogy tényleg a megadott hosszúságú blokkot olvastunk-e be és ha igen, akkor folytatjuk a következő blokkal, ha pedig nem, akkor `CaffFormatErrorExceptiont` dobunk a megfelelő hiabüzenettel. 
+
+Ez a folyamat egy `try-catch` blokkban van, így minden formátum kivételt elkapunk, ha előfordul ilyen. Ekkor kiírjuk a standard kimenetre a hibaüzenetet, majd leállítjuk a programot.
+
+Sikeres beolvasás után a `gif.h` könyvtár `GifWriter` objektumának segítségével létrehozzuk a gif fájlt a beolvasott szélesség, hosszúság alapján.
+
+Ezután már csak a metaadatok kimentése van hátra, amit a `json.h` könyvtárnak köszönhetően egy `json` C++ objektumba tudunk menteni, aminek létezik `<<` operátora, így könnyen fájlba írható.
 
 ## Memory-leak ellenőrzés
 Az ellenőrzéshez a [_valgrind_](https://www.valgrind.org/) eszközt használtuk. A program nem talált memóriaszivárgást a programban:
