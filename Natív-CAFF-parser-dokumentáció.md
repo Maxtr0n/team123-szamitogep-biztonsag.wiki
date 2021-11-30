@@ -63,6 +63,6 @@ A második futás 6 óra elteltével talált [egy hibás bemenetet](https://gith
 A képernyőkép készítése után nem sokkal sajnos a virtuális gép, amiben az AFL futott, összeomlott, ezért elölről kezdtük a futtatást.
 
 ### 3. futtatás
-Ez a futás 4 szálon, kb. 20,5 óráig tartott. Az AFL összesen nagyjából 460-461 ezer esetet próbált végig, s ebből egy hibát sem fedezett fel.
+Ez a futás 4 szálon, kb. 21,5 óráig tartott. Az AFL összesen nagyjából 460-461 ezer esetet próbált végig, s ebből egy hibát sem fedezett fel.
 
 ![AFL run3](https://raw.githubusercontent.com/Maxtr0n/team123-szamitogep-biztonsag/main/images/afl_run3_final.png)
