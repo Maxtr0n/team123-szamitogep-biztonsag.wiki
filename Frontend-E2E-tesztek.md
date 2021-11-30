@@ -110,8 +110,62 @@ Az előbb feltöltött képemhez még nem érkeztek kommentek (13.ábra). Ehhez 
 
 ### Megjegyzés törlés
 
+Az előbbiekben hozzáadott megjegyzésemet törlöm, a felületen el is tűnik, és az adatbáziban az **IsDeleted** flag True-ra változik.
 
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/after_delete.PNG" width="50%"/><br>
+  <b>16. ábra: Hozzászólás törlése</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/after_delete_comment_db.PNG" width="100%"/><br>
+  <b>17. ábra: Hozzászólás IsDeleted flag True-ra változott</b>
+</p>
 
 ### Felhasználói adat módosítás
+
+A keresztnevemet **Józsefre**, a vezetéknevemet **Tesztre** módosítom, ami a felületen és az adatbázisban is látszódik.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/edit.PNG" width="50%"/><br>
+  <b>18. ábra: Felhasználói név módosítás</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/edit_ui.PNG" width="60%"/><br>
+  <b>19. ábra: Módosítás eredménye a felületen</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/edit_Db.PNG" width="100%"/><br>
+  <b>20. ábra: Módosítás eredménye az adatbázisban</b>
+</p>
+
 ### Jelszó módosítás
+
+A jelszó módosítást szemléletesen nem dokumentálható, sikeres művelet esetén viszont egy ilyen _toast_ üzenetet kapunk:
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/pw_change.PNG" width="100%"/><br>
+  <b>21. ábra: Sikeres jelszó módosítás</b>
+</p>
+
 ### CAFF fájl törlés
+
+A törlést követően a felületen eltűnik az előbb létrehozott CAFF fájlunk, az adatbázisban pedig átíródik az _IsDeleted_ flag True-ra.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/caff_delete.PNG" width="100%"/><br>
+  <b>22. ábra: Törlés eredménye a felületen</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/caff_delete_db.PNG" width="100%"/><br>
+  <b>22. ábra: Törlés eredménye az adatbázisban</b>
+</p>
+
+### User tesztek összegzése
+
+
+
+## Admin tesztesetek
