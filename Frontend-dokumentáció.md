@@ -104,3 +104,48 @@ Alatta találhatóak a saját caff fájljaink egy apróbb felbontásban, ezen sz
 </p>
 
 ## Admin pages
+### Caff Images page
+Az Admin felhasználó számára két oldalt jelenítünk meg: a **Caff Images** és a **Users** page-et. Az elsőnél az összes felhasználó összes feldolgozás utáni CAFF fájlját tekinthetjük meg, a másodiknál az összes felhasználót, és azok adatait. A _Caff Images_ pagen felül a kereső segítségével szűrhetünk a felhasználó nevére vagy leírásra kis- és nagybetűtől függetlenül. Egy caff fájlhoz hozzátartozik a létrehozó felhasználó neve (15. ábrán: **Mina Emard**), a CAFF-hoz tartozó rövidebb leírás (**"Provident ut occaecati..."**), az _i_ gombra kattintva a **metadata** információk (), a feldolgozás utáni gif, a kártya alsó felén pedig bal oldalon egy **Comments** gomb, ami a kommenteket tartalmazó dialógusablakot hozza fel (16. ábra), jobb oldalon pedig a letöltés és törlés gomb. A törlés gombbal az admin bármelyik Caff képet törölheti az adatbázisból. Emellett az admin a kommenteknél található kis szemetes ikonnal törölheti az adott kommentet megerősítést követően (17. ábra).
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/admin_caff_images.PNG" width="100%"/>
+  <b>14. ábra: Caff Images page.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/admin_metadata.PNG" width="100%"/>
+  <b>15. ábra: Metadata.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/admin_comments.PNG" width="100%"/>
+  <b>16. ábra: Kommentek dialógus.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/admin_delete_comment.PNG" width="100%"/>
+  <b>17. ábra: Komment törlése.</b>
+</p>
+
+### Users page
+A Users oldalon az admin az összes felhasználót megtekintheti. (18. ábra) Egy felhasználóhoz hozzátartozik a keresztneve, vezetékneve, email címe, és szerepe. Egy felhasználó szerepe az alkalmazásunkban a következők lehetnek: Standard - ez a sima felhasználó, vagy Admin - ez az adminisztrátor szerepű felhasználó.  A felül található Add Admin gomb segítségével új adminisztrátort is hozzá lehet adni.(19. ábra) A felhasználó kártyák jobb oldalán az Edit profile gombbal az admin a felhasználó profilját tudja szerkeszteni. (20. ábra) A Delete profile gombbal pedig a felhaszálót tudja törölni az adatbázisból. (21. ábra)
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/admin_users.PNG" width="100%"/>
+  <b>18. ábra: Users page.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/admin_add_admin.PNG" width="100%"/>
+  <b>19. ábra: Admin hozzáadása.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/admin_edit_profile.PNG" width="100%"/>
+  <b>20. ábra: Felhasználói profil szerkesztése.</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/admin_delete_profile.PNG" width="100%"/>
+  <b>21. ábra: Felhasználó törlése.</b>
+</p>
