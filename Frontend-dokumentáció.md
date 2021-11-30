@@ -50,7 +50,7 @@ A Standard felhasználó számára két oldalt jelenítünk meg: a **Caff Images
 </p>
 
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/comments_dialog.PNG" width="100%"/>
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user/metadata.PNG" width="100%"/>
   <b>5. ábra: Metadata.</b>
 </p>
 
