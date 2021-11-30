@@ -166,6 +166,18 @@ A törlést követően a felületen eltűnik az előbb létrehozott CAFF fájlun
 
 ### User tesztek összegzése
 
+A specifikációban leírtak szerinti eseteket vizsgáltam meg, az ott megemlített funkcionális követelmények mindegyike teljesül a standard userre vonatkozóan. Az alábbi táblázatban összegzem, hogy az egyes tesztesetek milyen eredménnyel jártak.
 
+Követelmény | Eredmény |
+------------|----------------|
+Regisztráció | Adatok bekerülése db-be |
+Belépés újonnan regisztrált felhasználóval | Sikeres bejelentkezés |
+(Valid) CAFF fájl feltöltés | Felületen megjelenik az új fájl |
+CAFF fájl letöltés | A böngésző letöltések mappájában megjelenik a fájl |
+CAFF fájlok közötti keresés | Név vagy leírás részlet alapján jelennek meg a fájlok |
+Megjegyzés hozzáadása | A kommentek dialógusban megjelenik az új hozzászólás |
+Megjegyzés törlése | A kommentek dialógusban eltűnik a törölt hozzászólás |
+Felhasználói adat módosítás | A felületen megjelenik a módosítás utáni adat |
+CAFF törlés | A felületen eltűnik a törölt fájl |
 
 ## Admin tesztesetek
