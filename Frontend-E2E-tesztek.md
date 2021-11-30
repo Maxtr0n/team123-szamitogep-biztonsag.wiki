@@ -35,7 +35,7 @@ Ezt követően be is került az adatbázisba az új user **82-es id-val**:
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/reg_db.PNG" width="100%"/><br>
-  <b>5. ábra: User tábla regisztráció után</b>
+  <b>5. ábra: Regisztráció eredménye az adatbázisban</b>
 </p>
 
 ### Bejelentkezés
@@ -58,12 +58,12 @@ Feltöltéshez az egyik teszt .caff fájlt használtam _Ez egy teszt leírás!_ 
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/upload.PNG" width="100%"/><br>
-  <b>8. ábra: Sikeres feltöltés felületen</b>
+  <b>8. ábra: Feltöltés eredménye a felületen</b>
 </p>
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/upload_db.PNG" width="100%"/><br>
-  <b>9. ábra: Sikeresn feltöltés adatbázisban</b>
+  <b>9. ábra: Feltöltés eredménye az adatbázisban</b>
 </p>
 
 ### CAFF fájl letöltés
@@ -114,12 +114,12 @@ Az előbbiekben hozzáadott megjegyzésemet törlöm, a felületen el is tűnik,
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/after_delete.PNG" width="50%"/><br>
-  <b>16. ábra: Hozzászólás törlése</b>
+  <b>16. ábra: Hozzászólás törlésének eredménye a felületen</b>
 </p>
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/after_delete_comment_db.PNG" width="100%"/><br>
-  <b>17. ábra: Hozzászólás IsDeleted flag True-ra változott</b>
+  <b>17. ábra: Hozzászólás törlésének eredménye az adatbázisban</b>
 </p>
 
 ### Felhasználói adat módosítás
