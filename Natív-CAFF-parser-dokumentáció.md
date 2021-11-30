@@ -59,3 +59,10 @@ A hibák [javítása után](https://github.com/Maxtr0n/team123-szamitogep-bizton
 A második futás 6 óra elteltével talált [egy hibás bemenetet](https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/parser/examples/run2_fail.caff), a gif generálásánál volt egy nem kezelt hiba, melyet [javítottunk](https://github.com/Maxtr0n/team123-szamitogep-biztonsag/commit/37f3496900699d30bd7ea96c4277ef140fcc4e70).
 
 ![AFL run2](https://raw.githubusercontent.com/Maxtr0n/team123-szamitogep-biztonsag/main/images/afl_run2_final.png)
+
+A képernyőkép készítése után nem sokkal sajnos a virtuális gép, amiben az AFL futott, összeomlott, ezért elölről kezdtük a futtatást.
+
+### 3. futtatás
+Ez a futás 4 szálon, kb. 20,5 óráig tartott. Az AFL összesen nagyjából 460-461 ezer esetet próbált végig, s ebből egy hibát sem fedezett fel.
+
+![AFL run3](https://raw.githubusercontent.com/Maxtr0n/team123-szamitogep-biztonsag/main/images/afl_run3_final.png)
