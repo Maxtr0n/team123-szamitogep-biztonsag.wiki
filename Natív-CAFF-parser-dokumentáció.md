@@ -27,7 +27,7 @@ A parser program a két külső könyvtáron kívül három fájlból áll:
 ### parserClasses.hpp
 Ebben a fájlban vannak definiálva a parsoláshoz szükséges osztályok és azok függvényei.
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/110807f04e4877b85d2cd65a5c8b1c33584116be/images/caff_diagram.png"/><br>
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/21568c325e9b6e3f794c585e865ff739db79f0ab/images/caff_diagram.png"/><br>
   <b>parserClasses.hpp osztálydiagram</b>
 </p>
 
