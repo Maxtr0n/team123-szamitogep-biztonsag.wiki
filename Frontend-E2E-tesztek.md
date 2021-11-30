@@ -143,7 +143,7 @@ A keresztnevemet **Józsefre**, a vezetéknevemet **Tesztre** módosítom, ami a
 
 ### Jelszó módosítás
 
-A jelszó módosítást szemléletesen nem dokumentálható, sikeres művelet esetén viszont egy ilyen _toast_ üzenetet kapunk:
+A jelszó módosítás szemléletesen nem dokumentálható, sikeres művelet esetén viszont egy ilyen _toast_ üzenetet kapunk:
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/pw_change.PNG" width="100%"/><br>
