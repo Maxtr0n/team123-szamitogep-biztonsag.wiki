@@ -18,7 +18,7 @@ Néhány teszteset vizsgálatához célszerű, ha már tartalmaz az adatbázis p
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/db/comments.PNG" width="70%"/><br>
-  <b>2. ábra: Comment tábla részlet.</b>
+  <b>3. ábra: Comment tábla részlet.</b>
 </p>
 
 ## Standard User tesztesetek
@@ -28,22 +28,69 @@ A regisztráció a következő adatokkal történt:
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/registration.PNG" width="50%"/><br>
-  <b>3. ábra: Regisztráció</b>
+  <b>4. ábra: Regisztráció</b>
 </p>
 
-Ezt követően be is került az adatbázisba az új user:
+Ezt követően be is került az adatbázisba az új user **82-es id-val**:
 
 <p align="center">
   <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/reg_db.PNG" width="100%"/><br>
-  <b>4. ábra: User tábla regisztráció után</b>
+  <b>5. ábra: User tábla regisztráció után</b>
 </p>
 
 ### Bejelentkezés
+
+A fent megadott adatokkal be is jelentkezhettünk a rendszerbe:
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/login.PNG" width="100%"/><br>
+  <b>6. ábra: Bejelentkezés</b>
+</p>
+
 ### CAFF fájl feltöltés
+
+Feltöltéshez az egyik teszt .caff fájlt használtam _Ez egy teszt leírás!_ leírással. Ez meg is jelent a profilomon és az adatbázisban is **85-ös id-val és a hozzátartozó 82-es userId-val**.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/preview.PNG" width="100%"/><br>
+  <b>7. ábra: Előnézet</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/upload.PNG" width="100%"/><br>
+  <b>8. ábra: Sikeres feltöltés felületen</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/upload_db.PNG" width="100%"/><br>
+  <b>9. ábra: Sikeresn feltöltés adatbázisban</b>
+</p>
+
 ### CAFF fájl letöltés
+
+Letöltés esetén a letöltött fájl neve az aktuális időpont másodpercben és a fájl id-jának konkatenációja.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/download.PNG" width="100%"/><br>
+  <b>10. ábra: Letöltés</b>
+</p>
+
 ### Fájl keresés
+
+Keresés történhet a felhasználó neve és a leírás alapján. Egyik esetben sem számít a kis -és nagybetű, tartalmazást vizsgálunk.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/search_by_name.PNG" width="100%"/><br>
+  <b>11. ábra: Keresés név alapján</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/search_by_desc.PNG" width="100%"/><br>
+  <b>12. ábra: Keresés leírás alapján</b>
+</p>
+
 ### Megjegyzés hozzáadás
 ### Megjegyzés törlés
 ### Felhasználói adat módosítás
 ### Jelszó módosítás
-### 
+### CAFF fájl törlés
