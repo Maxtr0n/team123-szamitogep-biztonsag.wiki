@@ -90,7 +90,28 @@ Keresés történhet a felhasználó neve és a leírás alapján. Egyik esetben
 </p>
 
 ### Megjegyzés hozzáadás
+
+Az előbb feltöltött képemhez még nem érkeztek kommentek (13.ábra). Ehhez adtam hozzá egyet _Ez egy teszt komment!_ szöveggel. Az adatbázisba is bekerült **329-es id-val a 85-ös azonosítójú caff fájlra és a 82-es azonosítójú felhasználó által**.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/no_comments.PNG" width="50%"/><br>
+  <b>13. ábra: Nincs hozzászólás</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/comment.PNG" width="50%"/><br>
+  <b>14. ábra: Új hozzászólás</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/user_test/comment_db.PNG" width="100%"/><br>
+  <b>15. ábra: Új hozzászólás az adatbázisban</b>
+</p>
+
 ### Megjegyzés törlés
+
+
+
 ### Felhasználói adat módosítás
 ### Jelszó módosítás
 ### CAFF fájl törlés
