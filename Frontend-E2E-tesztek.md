@@ -186,17 +186,17 @@ Az admin tesztesetek során főleg az admin specifikus feladatok tesztelésére 
 Az admin egyik lényeges funkciója, hogy bármilyen CAFF fájlt képes törölni az adatbázisból. Ezt úgy teszteltük, hogy a "Beatae eum consequatur..." leírású CAFF fájlt töröltük a webes felületen. Majd ennek eredményét összehasonlítottuk az adatbázisban lévő állapotokkal. A teszt sikeres volt.
 
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/caff_delete_start1.PNG" width="100%"/><br>
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/caff_delete_start1.png" width="100%"/><br>
   <b>23. ábra: Caff fájl a felületen</b>
 </p>
 
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/caff_delete_start2.PNG" width="100%"/><br>
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/caff_delete_start2.png" width="100%"/><br>
   <b>24. ábra: Caff fájl az adatbázisban</b>
 </p>
 
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/caff_delete_after.PNG" width="100%"/><br>
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/caff_delete_after.png" width="100%"/><br>
   <b>25. ábra: Caff fájl törlésének eredménye</b>
 </p>
 
@@ -204,12 +204,12 @@ Az admin egyik lényeges funkciója, hogy bármilyen CAFF fájlt képes töröln
 Az admin bármilyen kommentet képes törölni. Ezt úgy teszteltük, hogy a "Bella Goyette" user által beküldött "Mollitia temporibus..." kommentet töröltük a webes felületről, majd majd ennek eredményét összehasonlítottuk az adatbázisban lévő állapotokkal. A teszt sikeres volt.
 
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_start1.PNG" width="100%"/><br>
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_start1.png" width="100%"/><br>
   <b>26. ábra: Comment a felületen</b>
 </p>
 
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_start2.PNG" width="100%"/><br>
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_start2.png" width="100%"/><br>
   <b>27. ábra: Comment az adatbázisban</b>
 </p>
 
