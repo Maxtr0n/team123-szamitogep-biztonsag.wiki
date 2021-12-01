@@ -181,3 +181,99 @@ Felhasználói adat módosítás | A felületen megjelenik a módosítás utáni
 CAFF törlés | A felületen eltűnik a törölt fájl |
 
 ## Admin tesztesetek
+Az admin tesztesetek során főleg az admin specifikus feladatok tesztelésére fókuszáltunk, mivel az általános funkcionalitás tesztelését a User tesztesetekkel elég jól lefedtük.
+### CAFF törlés
+Az admin egyik lényeges funkciója, hogy bármilyen CAFF fájlt képes törölni az adatbázisból. Ezt úgy teszteltük, hogy a "Beatae eum consequatur..." leírású CAFF fájlt töröltük a webes felületen. Majd ennek eredményét összehasonlítottuk az adatbázisban lévő állapotokkal. A teszt sikeres volt.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/caff_delete_start1.PNG" width="100%"/><br>
+  <b>23. ábra: Caff fájl a felületen</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/caff_delete_start2.PNG" width="100%"/><br>
+  <b>24. ábra: Caff fájl az adatbázisban</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/caff_delete_after.PNG" width="100%"/><br>
+  <b>25. ábra: Caff fájl törlésének eredménye</b>
+</p>
+
+### Komment törlés
+Az admin bármilyen kommentet képes törölni. Ezt úgy teszteltük, hogy a "Bella Goyette" user által beküldött "Mollitia temporibus..." kommentet töröltük a webes felületről, majd majd ennek eredményét összehasonlítottuk az adatbázisban lévő állapotokkal. A teszt sikeres volt.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_start1.PNG" width="100%"/><br>
+  <b>26. ábra: Comment a felületen</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_start2.PNG" width="100%"/><br>
+  <b>27. ábra: Comment az adatbázisban</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_after1.png" width="100%"/><br>
+  <b>28. ábra: Comment törlésének eredménye</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_after2.png" width="100%"/><br>
+  <b>29. ábra: Comment törlésének eredménye az adatbázisban</b>
+</p>
+
+### Admin hozzáadás
+Az admin felhasználók képesek új admin felhasználókat létrehozni. Ezt úgy teszteltük, hogy a felületen hozzáadtunk egy "Teszt Admin" nevű felhasználót, majd az adatbázisban megnéztük, hogy létrejött az adott nevű felhasználó, és megkapta az Admin (0) jogosultságot. A teszt sikeres volt.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_after2.png" width="100%"/><br>
+  <b>30. ábra: Admin hozzáadása a felületen</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_after2.png" width="100%"/><br>
+  <b>31. ábra: Admin hozzáadás előzménye az adatbázisban</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_after2.png" width="100%"/><br>
+  <b>32. ábra: Admin hozzáadás eredménye az adatbázisban</b>
+</p>
+ 
+### User profil szerkesztés
+Az adminok képesek a felhasználók profiljait szerkeszteni (keresztnév, vezetéknév). Ezt úgy teszteltük, hogy egy meglévő "Bella Goyette" nevű felhasználó nevét átírtuk "Bella GoyetteTeszt"-re, majd megnéztük, hogy az adatbázisban is létrejött-e a változás. A teszt sikeres volt.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/edit_profile_start1.png" width="100%"/><br>
+  <b>33. ábra: Felhasználó szerkesztés a felületen</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/edit_profile_start2.png" width="100%"/><br>
+  <b>34. ábra: Felhasználó szerkesztés előzménye az adatbázisban</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/edit_profile_after.png" width="100%"/><br>
+  <b>35. ábra: Felhasználó szerkesztés eredménye az adatbázisban</b>
+</p>
+
+
+### User törlés
+Az adminok képesek bármilyen felhasználót törölni. Ezt úgy teszteltük, hogy a "Reina Price" nevű felhasználót töröltük a webes felületen, majd megnéztük, hogy az adatbázisban is végbement-e a törlés, azaz az IsDeleted property átbillent-e egyes értékre. A teszt sikeres volt.
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/delete_user_start1.png" width="100%"/><br>
+  <b>36. ábra: Felhasználó törlése a felületen</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/delete_user_start2.png" width="100%"/><br>
+  <b>37. ábra: Felhasználó törlés a előzménye az adatbázisban</b>
+</p>
+
+<p align="center">
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/delete_user_after.png" width="100%"/><br>
+  <b>38. ábra: Felhasználó törlés a felületen eredménye az adatbázisban</b>
+</p>
