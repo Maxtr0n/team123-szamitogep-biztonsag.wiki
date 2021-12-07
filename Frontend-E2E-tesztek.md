@@ -227,17 +227,17 @@ Az admin bármilyen kommentet képes törölni. Ezt úgy teszteltük, hogy a "Be
 Az admin felhasználók képesek új admin felhasználókat létrehozni. Ezt úgy teszteltük, hogy a felületen hozzáadtunk egy "Teszt Admin" nevű felhasználót, majd az adatbázisban megnéztük, hogy létrejött az adott nevű felhasználó, és megkapta az Admin (0) jogosultságot. A teszt sikeres volt.
 
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_after2.png" width="100%"/><br>
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/add_admin_start1.png" width="100%"/><br>
   <b>30. ábra: Admin hozzáadása a felületen</b>
 </p>
 
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_after2.png" width="100%"/><br>
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/add_admin_start2.png" width="100%"/><br>
   <b>31. ábra: Admin hozzáadás előzménye az adatbázisban</b>
 </p>
 
 <p align="center">
-  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/comment_delete_after2.png" width="100%"/><br>
+  <img src="https://github.com/Maxtr0n/team123-szamitogep-biztonsag/blob/main/images/frontend/admin/teszt/add_admin_after.png" width="100%"/><br>
   <b>32. ábra: Admin hozzáadás eredménye az adatbázisban</b>
 </p>
  
